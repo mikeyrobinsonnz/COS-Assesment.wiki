@@ -14,4 +14,4 @@
 
 ## Different Elements
 
-My Game was based in C# and built in Visual Studio 2019 over the course of 2 terms (slow i know). I used an automatic KanBan on Github as a Program Management tooL and also made a commit to GitHub after each session, this helped immensely, as whenever i found a bug i recorded it on KanBan and could easily comeback to it.
+My Game was based in C# and built in Visual Studio 2019 over the course of 2 terms (slow i know). I used an automatic KanBan on Github as a Program Management tooL and also made a commit to GitHub after each session, this helped immensely, as whenever I found a bug i recorded it on KanBan and could easily comeback to it. Additionally, the automatic commit feature on visual studio was great and aided me in keeping a "diary of my programming progression.
